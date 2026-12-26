@@ -1,5 +1,6 @@
 # 📊 Data Analytics Project
 ## 📌 Overview
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c84b3c93-7809-4d4e-a198-0111dd330d0b" />
 
 This project demonstrates an end-to-end **Data Analytics workflow**, including data loading, cleaning, exploratory data analysis (EDA), SQL querying, dashboard creation, and reporting.
 The objective is to extract meaningful insights from raw data and present them through interactive dashboards and reports for better decision-making.
@@ -76,6 +77,7 @@ GROUP BY category;
   * Trends and patterns
 
 ---
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/b37737d6-61c4-48a0-865a-418156414843" />
 
 ### 7️⃣ Presentation (Gamma PPT)
 
